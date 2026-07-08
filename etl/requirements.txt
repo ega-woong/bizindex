@@ -1,0 +1,8 @@
+requests
+gspread
+google-auth
+bcrypt
+python-dotenv
+openpyxl
+msoffcrypto-tool
+playwright

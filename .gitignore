@@ -1,0 +1,10 @@
+node_modules/
+dist/
+__pycache__/
+*.pyc
+venv/
+.env
+service_account.json
+cafe24_token.json
+.jwt_secret
+*.log

@@ -332,8 +332,8 @@ def get_period_months(start: str, end: str) -> list[str]:
 
 # ── API ───────────────────────────────────────────────────────────────────────
 
-@app.get("/")
-def root():
+@app.get("/healthz")
+def healthz():
     return {"status": "ok", "service": "EGA Dashboard API"}
 
 # 자사몰(cafe24) 전용 마케팅 플랫폼 (ad_channel_map 시트 없을 때 fallback)
